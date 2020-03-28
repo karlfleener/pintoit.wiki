@@ -30,7 +30,5 @@ Pintoit, a Pinterest clone, is a visual discovery engine that allows users to pi
  **7. A production README (04/16/2020, 0.5 Days)**
 
 **Bonus: notifications**
-
 **Bonus: private boards**
-
 **Bonus: likes**
