@@ -27,9 +27,6 @@ Pintoit, a Pinterest clone, is a visual discovery engine that allows users to pi
 **6. Discover Feed on Homepage (04/15/2020, 2 Days)**
 * A user's homepage displays pins from their followed boards/users
 
- **7. A production README (04/16/2020, 0.5 Days)**
+**7. A production README (04/16/2020, 0.5 Days)**
 
-**Bonus: notifications**
-
-**Bonus: private boards**
-**Bonus: likes**
+**Bonus: notifications, private boards, likes**
