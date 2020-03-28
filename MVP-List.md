@@ -1,4 +1,5 @@
 **Summary**
+
 Pintoit, a Pinterest clone, is a visual discovery engine that allows users to pin ideas, inspiration, or anything of interest to boards they have created.
 
 **1. Hosting on Heroku (04/06/2020)**
