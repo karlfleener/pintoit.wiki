@@ -18,6 +18,7 @@
 | id            | integer   | primary key, not null   |
 | board_name    | string    | not null, unique, index |
 | description   | string    | not null                |
+| user_id       | integer   | foreign_key, not null   |
 | created_at    | datetime  | not null                |
 | updated_at    | datetime  | not null                |
 
