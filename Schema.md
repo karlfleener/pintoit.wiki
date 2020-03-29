@@ -1,4 +1,5 @@
 |Users|
+|-----|
 
 | First Header  | Second Header |
 | ------------- | ------------- |
