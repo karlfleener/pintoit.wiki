@@ -4,13 +4,22 @@
 | ------------ | --------- | ------- |
 | id | integer  | primary key, not null |
 | username | string | not null, unique, index |
+| email | string | not null, unique, index |
+| age | integer | not null |
+| password_digest | string | not null |
+| session_token | string | not null, unique, index |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### `boards`
 
-| column name  | data type | details |
-| ------------ | --------- | ------- |
-| id | integer  | primary key, not null |
-| board_name | string | not null, unique, index |
+| column name   | data type | details |
+| ------------- | --------- | ------- |
+| id            | integer   | primary key, not null |
+| board_name    | string    | not null, unique, index |
+| description   | string    | not null |
+| created_at    | datetime  | not null |
+| updated_at    | datetime  | not null |
 
 ### `pins`
 
@@ -18,3 +27,17 @@
 | ------------ | --------- | ------- |
 | id | integer  | primary key, not null |
 | title | string | not null, unique, index |
+| description | string | not null |
+| creator_id | integer| not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+### `board_pins`
+
+| column name  | data type | details |
+| ------------ | --------- | ------- |
+| id | integer  | primary key, not null |
+| board_id | integer | foreign_key, not null |
+| pin_id | integer | foreign_key, not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
