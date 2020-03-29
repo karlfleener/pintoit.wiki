@@ -1,5 +1,4 @@
-|**Users**|
-|-----|
+`users`
 
 | First Header  | Second Header |
 | ------------- | ------------- |
