@@ -1,6 +1,6 @@
 ### `users`
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| column name  | data type | details |
+| ------------ | --------- | ------- |
+| id | integer  | primary key, not null |
+| username | string | not null, unique, index |
