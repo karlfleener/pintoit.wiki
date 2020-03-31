@@ -1,9 +1,7 @@
+```
 {
-
   entities: {
-
     users: {
-
       1: {
         id: 1,
         username: "user1",
@@ -89,3 +87,4 @@
     currentUser: 3,
   }
 }
+```
