@@ -29,6 +29,7 @@
 | id           | integer   | primary key, not null   |
 | title        | string    | not null, index         |
 | description  | string    | not null                |
+| image_url    | string    | not null                |
 | creator_id   | integer   | foreign_key, not null   |
 | created_at   | datetime  | not null                |
 | updated_at   | datetime  | not null                |
