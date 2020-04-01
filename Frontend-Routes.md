@@ -1,40 +1,48 @@
-* `Root`
+* **`Root`**
   * `App`
     * `NavBar`
     * `DiscoverFeed`
 
-* `/`
+* **`/`**
   * `PinIndex` (if logged in)
     * `PinItems`
   * `SessionForm` (if not logged in)
 
-* `/login`
+* **`/login`**
   * `SessionForm`
-    * modal (pinterest url doesn't change)
+    * modal (Pinterest url doesn't change)
 
-* `/signup`
+* **`/signup`**
   * `SessionForm`
-    * modal (pinterest url doesn't change)
+    * modal (Pinterest url doesn't change)
 
-* `/users/:userId`(pinterest url /username)
+* **`/users/:userId`**(pinterest url /username)
   * `Profile`
   * `BoardIndex`
     * `BoardIndexItems`
 
-* `/users/:userId/boards` (same as profile)
+* **`/users/:userId/boards`** (same as profile)
   * `BoardIndex`
     * `BoardIndexItems`
 
-* `/users/:userId/:boardId`
+* **`/users/:userId/:boardId`**
   * `PinIndex`
     * `PinIndexItems`
 
-* `/users/:userId/pins` 
+* **`/users/:userId/pins`**
   * `PinIndex`
     * `PinIndexItems`
 
-*/pin/:pinId
+* **`/pin/:pinId`**
   * `PinShow`
+
+* **`/board/new`** 
+  * `BoardForm`
+    * modal (Pinterest url doesn't change)
+
+* **`/pin/new`**
+  * `PinForm`
+
 
 
 
