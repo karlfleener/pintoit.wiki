@@ -5,10 +5,10 @@
   * Login/Signup form (if logged out)
 
 ### API Endpoints
-  * `GET /api/users`
-    * user
 
 ### `users`
+  * `GET /api/users`
+    * users index
   * `GET /api/users/:id`
     * show user's profile
   * `POST /api/users`
