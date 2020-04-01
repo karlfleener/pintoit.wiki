@@ -25,11 +25,11 @@
   * `BoardIndex`
     * `BoardIndexItems`
 
-* **`/users/:userId/:boardId`**
+* **`/users/:userId/pins`**
   * `PinIndex`
     * `PinIndexItems`
 
-* **`/users/:userId/pins`**
+* **`/users/:userId/:boardId`**
   * `PinIndex`
     * `PinIndexItems`
 
