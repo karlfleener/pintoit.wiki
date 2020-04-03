@@ -51,22 +51,19 @@
       7: {
         id: 7,
         title: "parrot",
-        imgUrl: "https://66.media.tumblr.com/d4b90a65ab59083bb100f2e2b08bd0f6/tumblr_nhqkl8TbU11u55etpo1_500.jpg"
-        link: "https://marsala2015.tumblr.com/post/107278612596"
+        link: "https://marsala2015.tumblr.com/post/107278612596",
         pinCreatorId: 2
       }
       8: {
         id: 8,
         title: "mountain creek",
-        imgUrl: "https://i.insider.com/5a25b4ef3339b009268b45d3?width=1800&format=jpeg&auto=webp"
-        link: "https://www.insider.com/worlds-most-beautiful-mountains-2017-12"
+        link: "https://www.insider.com/worlds-most-beautiful-mountains-2017-12",
         pinCreatorId: 3
       }
       9: {
         id: 9,
         title: "structure",
-        imgUrl: "http://www.nikon-me.com/tmp/Asia/2419865273/3760176746/2586568015/286546384/152549275/223421011/542011102/3327493404/1435126055/1822983426/1699239092.jpg"
-        link: "http://www.nikon-me.com/ar_ME/nikon_school/nikon_school_article?lang=&ID=templatedata/en_Asia/taggable_content/data/learn_and_explore/A-blueprint-to-architecture-photography&Category=learn-and-explore-new&Section="
+        link: "http://www.nikon-me.com/ar_ME/nikon_school/nikon_school_article?lang=&ID=templatedata/en_Asia/taggable_content/data/learn_and_explore/A-blueprint-to-architecture-photography&Category=learn-and-explore-new&Section=",
         pinCreatorId: 1
       }
     }
