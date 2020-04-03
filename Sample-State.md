@@ -81,7 +81,7 @@
   },
 
   session: {
-    currentUser: 3,
+    currentUser: 3
   }
 }
 ```
