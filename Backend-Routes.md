@@ -11,8 +11,13 @@
     * users index
   * `GET /api/users/:id`
     * show user's profile
+  * `DELETE /api/users/:id`
+    * delete user
+  * `PATCH /api/users/:id`
+    * update user
   * `POST /api/users`
     * create user
+
 
 ### `session`
   * `DELETE /api/session`
