@@ -51,6 +51,6 @@
 | id               | integer   | primary key, not null         |
 | follower_id      | integer   | foreign_key, not null, index  |
 | followed_id      | integer   | foreign_key, not null, index  |
-| followed_type    | integer   | foreign_key, not null         |
+| followed_type    | string    | not null                      |
 | created_at       | datetime  | not null                      |
 | updated_at       | datetime  | not null                      |
