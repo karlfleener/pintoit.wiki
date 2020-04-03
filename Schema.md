@@ -16,7 +16,7 @@
 | column name   | data type | details                 |
 | ------------- | --------- | ----------------------- |
 | id            | integer   | primary key, not null   |
-| board_name    | string    | not null, unique, index |
+| title         | string    | not null, unique, index |
 | description   | string    | not null                |
 | user_id       | integer   | foreign_key, not null   |
 | created_at    | datetime  | not null                |
@@ -29,7 +29,7 @@
 | id           | integer   | primary key, not null   |
 | title        | string    | not null, index         |
 | description  | string    | not null                |
-| image_url    | string    | not null                |
+| link         | string    | not null                |
 | creator_id   | integer   | foreign_key, not null   |
 | created_at   | datetime  | not null                |
 | updated_at   | datetime  | not null                |
@@ -43,3 +43,14 @@
 | pin_id       | integer   | foreign_key, not null |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
+
+### `follows`
+
+| column name.     | data type | details               |
+| ---------------- | --------- | --------------------- |
+| id               | integer   | primary key, not null |
+| follower_id      | integer   | foreign_key, not null |
+| followed_id      | integer   | foreign_key, not null |
+| followed_type    | integer   | foreign_key, not null |
+| created_at       | datetime  | not null              |
+| updated_at       | datetime  | not null              |
