@@ -31,18 +31,21 @@
       4: {
         id: 4,
         title: "animals",
+        description: "",
         creatorId: 1,
         boardPinIds: [7, 29, 31]
       }
       5: {
         id: 5,
         title: "architecture",
+        description: "",
         creatorId: 3,
         boardPinIds: [9, 26, 37, 41]
       }
       6: {
         id: 6,
         title: "nature",
+        description: "",
         creatorId: 2,
         boardPinIds: [8, 15, 23, 42, 50]
       }
@@ -51,18 +54,21 @@
       7: {
         id: 7,
         title: "parrot",
+        description: "red parrot",
         link: "https://marsala2015.tumblr.com/post/107278612596",
         creatorId: 2
       }
       8: {
         id: 8,
         title: "mountain creek",
+        description: "beautiful mountain",
         link: "https://www.insider.com/worlds-most-beautiful-mountains-2017-12",
         creatorId: 3
       }
       9: {
         id: 9,
         title: "structure",
+        description: "great architecture",
         link: "http://www.nikon-me.com/ar_ME/nikon_school/nikon_school_article?lang=&ID=templatedata/en_Asia/taggable_content/data/learn_and_explore/A-blueprint-to-architecture-photography&Category=learn-and-explore-new&Section=",
         creatorId: 1
       }
