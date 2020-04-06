@@ -3,7 +3,6 @@
 | column name     | data type | details                 |
 | --------------- | --------- | ----------------------- |
 | id              | integer   | primary key, not null   |
-| username        | string    | not null, unique, index |
 | email           | string    | not null, unique, index |
 | age             | integer   | not null                |
 | password_digest | string    | not null                |
